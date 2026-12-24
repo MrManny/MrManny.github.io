@@ -22,6 +22,14 @@ Board, card and video game aficionado, aspiring archer, and builder with bravado
 Drone operator and open data contributor — mapping the real world on
 [OpenStreetMap](https://www.openstreetmap.org/user/MrManny) since 2015.
 
+## Drone Path *(Artifact)*
+
+Free, open-source toolkit turning DJI flight telemetry into synchronized map
+overlays and a searchable local archive — desktop app, CLI, and MCP server.
+
+- Explore [dronepath.dev](https://dronepath.dev/)
+- View source on [GitHub](https://github.com/MrManny/drone-path)
+
 ## Speak, Friend, and Enter *(Sorcery)*
 
 Choose one —

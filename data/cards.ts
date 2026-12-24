@@ -62,6 +62,32 @@ export const mockCards: MtgCardData[] = [
     },
   },
   {
+    title: 'Drone Path',
+    image: {
+      src: '/img/drone-path.webp',
+      alt: 'Drone Path: topographic contour rings and a dashed coral flight path over a dark slate background',
+    },
+    typeLine: 'Artifact',
+    description: [
+      'Free, open-source toolkit turning DJI flight telemetry into synchronized map overlays and a searchable local archive — desktop app, CLI, and MCP server.\n• Explore ',
+      { text: 'dronepath.dev', href: 'https://dronepath.dev/' },
+      ';\n• View source on ',
+      { text: 'GitHub', href: 'https://github.com/MrManny/drone-path' },
+      '.',
+    ],
+    fluffText:
+      '“Every flight leaves a trail. Some of us just refuse to let it vanish when the rotors stop.”',
+    // Charcoal slate, rounding out the deck's frame palette alongside
+    // blue, red, green, and ivory.
+    accent: '#3e3d42',
+    frameColors: {
+      highlight: '#636068',
+      shadow: '#222125',
+      panelTint: '#e2e0de',
+      edge: '#2c2a30',
+    },
+  },
+  {
     title: 'Speak, Friend, and Enter',
     image: {
       src: '/img/contact.webp',
