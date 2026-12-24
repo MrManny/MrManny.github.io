@@ -19,6 +19,10 @@ contributions, and how to reach him. Card-flavoured wording
 - [LinkedIn](https://www.linkedin.com/in/manuel-w-a54850235): Professional profile; the fastest way to reach him about roles.
 - [OpenStreetMap](https://www.openstreetmap.org/user/MrManny): Open-data mapping contributions since 2015.
 
+## Projects
+
+- [Drone Path](https://dronepath.dev/): Free, open-source toolkit for DJI flight-path map overlays and a searchable local archive (desktop app, CLI, MCP server). [Source on GitHub](https://github.com/MrManny/drone-path).
+
 ## Optional
 
 - [ResearchGate](https://www.researchgate.net/profile/Manuel-Warum): Research publications.
